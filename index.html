@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chukim Utumishi Baptist School — learning, faith and excellence from Grade 1 to Grade 9.">
+  <title>Chukim Utumishi Baptist School</title>
+  <style>
+    :root{--navy:#082b59;--blue:#1256a0;--sky:#eaf4ff;--gold:#f3bd48;--ink:#14243a;--muted:#607086;--white:#fff;--line:#dce6f1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#f8fbff}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    header{background:var(--white);position:sticky;top:0;z-index:10;box-shadow:0 2px 14px #082b5910}
+    .topline{background:var(--navy);color:#fff;font-size:.83rem;padding:7px 0}.topline .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);line-height:1.15}.crest{width:48px;height:48px;border-radius:14px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:1.5rem;border:3px solid var(--gold)}
+    .brand small{display:block;color:var(--muted);font-weight:600;font-size:.68rem;letter-spacing:.08em;margin-top:4px}.links{display:flex;gap:19px;align-items:center;font-size:.92rem;font-weight:700}.links a:hover{color:var(--blue)}.menu{display:none;border:0;background:var(--sky);padding:10px;border-radius:9px;font-size:1.2rem}
+    .btn{display:inline-block;background:var(--gold);color:var(--navy);padding:12px 19px;border-radius:9px;font-weight:800;border:0;cursor:pointer}.btn.blue{background:var(--blue);color:#fff}.btn.outline{background:transparent;border:1px solid #fff;color:#fff}
+    .hero{background:linear-gradient(110deg,#082b59f2,#1256a0df),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:88px 0 78px}
+    .hero-copy{max-width:690px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.4rem,6vw,4.5rem);line-height:1.06;margin:13px 0 18px}.hero p{font-size:1.12rem;max-width:580px;color:#e5efff}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .stats{margin-top:-28px;position:relative}.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:15px;box-shadow:0 12px 35px #082b5912;padding:22px}.stat{text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;color:var(--blue);font-size:1.7rem}.stat span{color:var(--muted);font-size:.88rem}
+    section{padding:72px 0}.section-head{max-width:650px;margin-bottom:30px}.section-head h2{font-size:2rem;line-height:1.2;color:var(--navy);margin:7px 0 12px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:24px;box-shadow:0 5px 20px #082b5908}.card .symbol{width:46px;height:46px;background:var(--sky);border-radius:12px;display:grid;place-items:center;font-size:1.4rem}.card h3{color:var(--navy);margin:13px 0 6px}.card p{color:var(--muted);margin:0}.soft{background:var(--sky)}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about-photo{min-height:350px;border-radius:18px;background:url('https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1000&q=85') center/cover}.ticks{padding:0;list-style:none}.ticks li{margin:10px 0}.ticks li:before{content:'✓';color:#16834a;font-weight:900;margin-right:10px}
+    .grade-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.grade{background:#fff;border:1px solid var(--line);border-radius:12px;text-align:center;padding:18px 8px;font-weight:800;color:var(--navy)}.grade span{display:block;color:var(--muted);font-size:.78rem;font-weight:500}
+    .portal{background:var(--navy);color:#fff}.portal .section-head h2{color:#fff}.portal .section-head p{color:#d4e4f8}.portal-box{background:#fff;color:var(--ink);border-radius:16px;padding:26px;max-width:620px}.portal-box label{display:block;font-weight:700;margin:12px 0 5px}.portal-box input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;font:inherit}.portal-box small{color:var(--muted);display:block;margin-top:12px}
+    .notice{border-left:4px solid var(--gold);background:#fff;padding:18px 20px;border-radius:0 12px 12px 0;margin:12px 0}.notice strong{color:var(--navy)}.notice p{margin:4px 0;color:var(--muted)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:25px}.contact-card p{color:var(--muted)}
+    footer{background:#061d3b;color:#d5e2f3;padding:38px 0 20px}.footer-row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer-row strong{color:#fff}.copyright{border-top:1px solid #ffffff22;margin-top:25px;padding-top:16px;font-size:.84rem;color:#9eb2cb}
+    .toast{display:none;background:#e9f8ef;color:#145b32;border:1px solid #bce6ca;padding:12px;border-radius:8px;margin-top:12px}
+    @media(max-width:800px){.links{display:none;position:absolute;top:78px;left:4%;right:4%;background:#fff;padding:18px;border-radius:12px;box-shadow:0 12px 30px #0002;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.about-photo{min-height:260px}.grade-grid{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:520px){.hero{padding:65px 0}.stat-grid{grid-template-columns:1fr 1fr;gap:18px}.stat:nth-child(2){border:0}.grid,.contact-grid{grid-template-columns:1fr}.grade-grid{grid-template-columns:repeat(2,1fr)}section{padding:55px 0}}
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="container"><span>📍 Kenya</span><span>Growing in knowledge, character and faith</span></div></div>
+  <header><div class="container"><nav>
+    <a class="brand" href="#home"><span class="crest">✝</span><span>CHUKIM UTUMISHI<small>BAPTIST SCHOOL</small></span></a>
+    <div class="links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#learning">Learning</a><a href="#news">News & Events</a><a href="#parents">Parents</a><a href="#contact">Contact</a></div>
+    <a class="btn nav-cta" href="#parents">Parent portal</a><button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+  </nav></div></header>
+  <main>
+    <section class="hero" id="home"><div class="container"><div class="hero-copy">
+      <div class="eyebrow">Welcome to our school</div><h1>Learning today.<br>Leading tomorrow.</h1>
+      <p>At Chukim Utumishi Baptist School, we nurture confident learners through quality education, strong values and a caring community.</p>
+      <div class="hero-actions"><a class="btn" href="#about">Discover our school</a><a class="btn outline" href="#contact">Get in touch</a></div>
+    </div></div></section>
+    <div class="container stats"><div class="stat-grid"><div class="stat"><strong>1–9</strong><span>Grade levels</span></div><div class="stat"><strong> CBC </strong><span>Learning pathway</span></div><div class="stat"><strong>✦</strong><span>Character building</span></div><div class="stat"><strong>♥</strong><span>Faith & community</span></div></div></div>
+    <section id="about"><div class="container about"><div><div class="eyebrow">Who we are</div><h2 style="font-size:2rem;color:var(--navy);line-height:1.2">A place to learn, grow and thrive</h2><p style="color:var(--muted)">Chukim Utumishi Baptist School is committed to helping every learner develop academically, socially and spiritually. We believe every child deserves encouragement, opportunity and a strong foundation for the future.</p><ul class="ticks"><li>Supportive and caring learning environment</li><li>Learning from Grade 1 to Grade 9</li><li>Focus on skills, creativity and good character</li><li>Partnership between school and parents</li></ul><a class="btn blue" href="#contact">Contact the school</a></div><div class="about-photo" role="img" aria-label="Learners studying in a classroom"></div></div></section>
+    <section class="soft" id="learning"><div class="container"><div class="section-head"><div class="eyebrow">Our learning journey</div><h2>Learning from Grade 1 to Grade 9</h2><p>Explore the learning stages. Notes, assignments and revision resources can be added by the school as they become available.</p></div><div class="grade-grid">
+      <div class="grade">Grade 1<span>Lower primary</span></div><div class="grade">Grade 2<span>Lower primary</span></div><div class="grade">Grade 3<span>Lower primary</span></div><div class="grade">Grade 4<span>Upper primary</span></div><div class="grade">Grade 5<span>Upper primary</span></div><div class="grade">Grade 6<span>Upper primary</span></div><div class="grade">Grade 7<span>Junior school</span></div><div class="grade">Grade 8<span>Junior school</span></div><div class="grade">Grade 9<span>Junior school</span></div></div></div></section>
+    <section><div class="container"><div class="section-head"><div class="eyebrow">Why choose us</div><h2>Education beyond the classroom</h2><p>We want learners to discover their strengths and use them to make a positive difference.</p></div><div class="grid">
+      <article class="card"><div class="symbol">📚</div><h3>Quality learning</h3><p>Encouraging curiosity, critical thinking and a love of learning.</p></article>
+      <article class="card"><div class="symbol">🤝</div><h3>Strong values</h3><p>Building respect, responsibility, kindness and integrity.</p></article>
+      <article class="card"><div class="symbol">⚽</div><h3>Talent & creativity</h3><p>Making room for sports, arts, teamwork and practical skills.</p></article>
+    </div></div></section>
+    <section class="soft" id="news"><div class="container"><div class="section-head"><div class="eyebrow">Stay connected</div><h2>School news & programmes</h2><p>Updates from the school community will appear here.</p></div>
+      <div class="notice"><strong>School announcements</strong><p>Official announcements and term updates will be published by the school administration.</p></div>
+      <div class="notice"><strong>Events & activities</strong><p>School events, meetings, sports and special programmes will be shared here.</p></div>
+      <div class="notice"><strong>Admissions information</strong><p>Contact the school office for current admission requirements and availability.</p></div>
+    </div></section>
+    <section class="portal" id="parents"><div class="container"><div class="section-head"><div class="eyebrow">Parent services</div><h2>Parent portal</h2><p>A planned secure space for parents to view their own child's school information.</p></div><div class="portal-box"><h3 style="color:var(--navy);margin-top:0">Parent sign-in preview</h3><form id="parentForm"><label for="parentEmail">Parent email or phone</label><input id="parentEmail" type="text" placeholder="Enter registered email or phone" required><label for="parentPassword">Password</label><input id="parentPassword" type="password" placeholder="Enter password" required><button class="btn blue" style="margin-top:16px" type="submit">Sign in</button><div class="toast" id="portalToast">This is a frontend preview only. Secure parent accounts are not connected yet.</div></form><small>Privacy matters: a live portal must verify each parent's identity on a secure server and only return records linked to that parent. Do not enter real passwords here.</small></div></div></section>
+    <section id="contact"><div class="container"><div class="section-head"><div class="eyebrow">Talk to us</div><h2>Contact Chukim Utumishi Baptist School</h2><p>For admissions, school programmes and fee enquiries, please contact the school office.</p></div><div class="contact-grid"><div class="contact-card"><h3 style="color:var(--navy)">School office</h3><p>📍 Kenya</p><p>☎ Phone: <em>Add official school phone number</em></p><p>✉ Email: <em>Add official school email address</em></p><p>Office hours: To be confirmed by the school.</p></div><div class="contact-card"><h3 style="color:var(--navy)">Fees & payments</h3><p>Parents should use payment instructions officially issued by the school. A live payment service can be connected after the school confirms its approved bank accounts and payment provider.</p><p><strong>Important:</strong> This website does not currently collect money or confirm payments.</p></div></div></div></section>
+  </main>
+  <footer><div class="container"><div class="footer-row"><div><strong>CHUKIM UTUMISHI BAPTIST SCHOOL</strong><p>Learning today. Leading tomorrow.</p></div><div><strong>Explore</strong><p><a href="#learning">Learning</a> · <a href="#news">News</a> · <a href="#parents">Parents</a></p></div></div><div class="copyright">© <span id="year"></span> Chukim Utumishi Baptist School. All rights reserved.</div></div></footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+    document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+    document.getElementById('parentForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('portalToast').style.display='block'});
+  </script>
+</body>
+</html>
